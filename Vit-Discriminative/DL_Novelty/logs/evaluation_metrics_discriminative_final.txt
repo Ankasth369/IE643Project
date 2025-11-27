@@ -1,0 +1,65 @@
+
+    =================================================
+    Anomaly Detection Evaluation Results (DISCRIMINATIVE - UNBIASED)
+    Model: adapter_financial_disc.pth
+    Architecture: ViT-Base-16 (Weighted Sampling)
+    Objective: Discriminative (BCE)
+    Dataset: Financial_test
+    Timestamp: Wed Nov 26 22:22:51 2025
+    =================================================
+    
+    [Execution Summary]
+    Total Evaluation Time: 1993.57s
+    Inference Time: 1555.41s
+    Total Time Points: 1000000
+    Total Windows: 83326
+    
+    [Overall Performance (Point-wise)]
+    Area Under ROC Curve (AUC-ROC): 0.500910
+    Area Under PR Curve (AUC-PR): 0.043486
+    
+    [Metrics @ Objective PA-F1 Threshold (0.075170 from Validation Set)]
+    Point-Adjusted F1 (PA-F1):    0.064037
+    Point-Adjusted Precision: 0.041585
+    Point-Adjusted Recall:    0.139181
+    
+    (Standard Metrics at this threshold)
+    Standard F1-Score:    0.066056
+    Standard Precision: 0.043338
+    Standard Recall:    0.138837
+    
+    =================================================
+
+
+    =================================================
+    Anomaly Detection Evaluation Results (DISCRIMINATIVE - UNBIASED)
+    Model: adapter_mitbih_disc.pth
+    Architecture: ViT-Base-16 (Weighted Sampling)
+    Objective: Discriminative (BCE)
+    Dataset: MIT-BIH_test
+    Timestamp: Thu Nov 27 04:20:40 2025
+    =================================================
+    
+    [Execution Summary]
+    Total Evaluation Time: 9376.57s
+    Inference Time: 8838.72s
+    Total Time Points: 6500000
+    Total Windows: 541659
+    
+    [Overall Performance (Point-wise)]
+    Area Under ROC Curve (AUC-ROC): 0.685145
+    Area Under PR Curve (AUC-PR): 0.000992
+    
+    [Metrics @ Objective PA-F1 Threshold (0.002524 from Validation Set)]
+    Point-Adjusted F1 (PA-F1):    0.001488
+    Point-Adjusted Precision: 0.000744
+    Point-Adjusted Recall:    0.976663
+    
+    (Standard Metrics at this threshold)
+    Standard F1-Score:    0.001488
+    Standard Precision: 0.000744
+    Standard Recall:    0.976663
+    
+    =================================================
+    
+    
